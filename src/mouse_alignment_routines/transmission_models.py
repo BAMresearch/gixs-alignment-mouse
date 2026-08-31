@@ -19,7 +19,7 @@ class PitchModel:
     parameters = field(init = False)
 
     def __attrs_post_init__(self):
-        self.parameters = pitch_model.make_params(x0=dict(value = 0, min = -1, max = 1),
+        self.parameters = pitch_model.make_params(x0=dict(value = 0, min = -2, max = 2),
                                                   length=dict(value = self.samplelength, vary = False),
                                                   ampl=dict(value = 1.0, vary = False),
                                                   beam_center=dict(value = 0.0, min = -0.1, max = 0.1),
